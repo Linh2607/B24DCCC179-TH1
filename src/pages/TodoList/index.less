@@ -1,0 +1,81 @@
+.todoListContainer {
+	padding: 24px;
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	min-height: 100vh;
+	display: flex;
+	align-items: flex-start;
+	justify-content: center;
+
+	.mainCard {
+		width: 100%;
+		max-width: 1200px;
+		border-radius: 12px;
+		box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+		background: white;
+
+		:global(.ant-card-head) {
+			background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+			border-radius: 12px 12px 0 0;
+
+			:global(.ant-card-head-title) {
+				color: white;
+				font-size: 24px;
+				font-weight: bold;
+			}
+		}
+	}
+
+	.statsWrapper {
+		margin-bottom: 24px;
+	}
+
+	.addButton {
+		background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+		border: none;
+		font-weight: bold;
+		margin-bottom: 24px;
+
+		&:hover {
+			opacity: 0.9;
+		}
+	}
+
+	.formWrapper {
+		margin-bottom: 24px;
+		padding: 20px;
+		background: #fafafa;
+		border-radius: 8px;
+		border: 2px solid #d9d9d9;
+	}
+
+	.emptyWrapper {
+		text-align: center;
+		padding: 40px 20px;
+
+		.emptyHint {
+			color: #999;
+			font-size: 14px;
+			margin-top: 16px;
+		}
+	}
+}
+
+@media (max-width: 768px) {
+	.todoListContainer {
+		padding: 12px;
+
+		.mainCard {
+			:global(.ant-card-head-title) {
+				font-size: 18px;
+			}
+		}
+
+		.statsWrapper {
+			margin-bottom: 16px;
+		}
+
+		.addButton {
+			margin-bottom: 16px;
+		}
+	}
+}

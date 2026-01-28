@@ -1,0 +1,34 @@
+.gameResultContainer {
+	animation: slideIn 0.3s ease-out;
+}
+
+.resultAlert {
+	:global(.ant-alert) {
+		border-radius: 8px;
+		font-size: 14px;
+		font-weight: 500;
+
+		:global(.ant-alert-message) {
+			font-size: 15px;
+		}
+	}
+}
+
+@keyframes slideIn {
+	from {
+		opacity: 0;
+		transform: translateY(-10px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@media (max-width: 768px) {
+	.resultAlert {
+		:global(.ant-alert-message) {
+			font-size: 13px;
+		}
+	}
+}

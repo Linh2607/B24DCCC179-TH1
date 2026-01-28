@@ -1,0 +1,86 @@
+.statsCard {
+	background: white;
+	border-radius: 8px;
+
+	:global(.ant-card-head) {
+		background: #f0f2f5;
+		border-bottom: 2px solid #d9d9d9;
+
+		:global(.ant-card-head-title) {
+			font-weight: bold;
+		}
+	}
+}
+
+.statistic {
+	text-align: center;
+	padding: 8px 0;
+	border-bottom: 1px solid #f0f0f0;
+
+	&:last-child {
+		border-bottom: none;
+	}
+
+	:global(.ant-statistic-title) {
+		font-size: 12px;
+		color: #666;
+		margin-bottom: 4px;
+	}
+
+	:global(.ant-statistic-content) {
+		font-size: 20px;
+
+		:global(.ant-statistic-content-value) {
+			font-weight: bold;
+		}
+
+		:global(.ant-statistic-content-suffix) {
+			font-size: 12px;
+			color: #999;
+			margin-left: 4px;
+		}
+
+		:global(.ant-statistic-content-prefix) {
+			margin-right: 6px;
+		}
+	}
+}
+
+.progressMessage {
+	margin-top: 12px;
+	padding: 12px;
+	background: linear-gradient(135deg, #f0f7ff 0%, #f5f0ff 100%);
+	border-radius: 6px;
+	border-left: 4px solid #667eea;
+	text-align: center;
+
+	p {
+		margin: 0;
+		font-size: 13px;
+		color: #333;
+		line-height: 1.5;
+
+		strong {
+			color: #667eea;
+			font-weight: 600;
+		}
+	}
+}
+
+@media (max-width: 768px) {
+	.statistic {
+		:global(.ant-statistic-title) {
+			font-size: 11px;
+		}
+
+		:global(.ant-statistic-content) {
+			font-size: 16px;
+		}
+	}
+
+	.progressMessage {
+		p {
+			font-size: 12px;
+		}
+	}
+}

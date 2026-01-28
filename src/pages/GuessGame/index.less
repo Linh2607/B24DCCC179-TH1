@@ -1,0 +1,54 @@
+.guessGameContainer {
+	padding: 24px;
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	.mainCard {
+		border-radius: 12px;
+		box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+		background: white;
+
+		:global(.ant-card-head) {
+			background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+			border-radius: 12px 12px 0 0;
+
+			:global(.ant-card-head-title) {
+				color: white;
+				font-size: 24px;
+				font-weight: bold;
+			}
+		}
+	}
+
+	.statsWrapper {
+		margin-bottom: 24px;
+	}
+
+	.messageWrapper {
+		margin-bottom: 24px;
+	}
+
+	.inputWrapper {
+		margin-bottom: 24px;
+	}
+
+	.actionWrapper {
+		display: flex;
+		gap: 12px;
+	}
+}
+
+@media (max-width: 768px) {
+	.guessGameContainer {
+		padding: 12px;
+
+		.mainCard {
+			:global(.ant-card-head-title) {
+				font-size: 18px;
+			}
+		}
+	}
+}

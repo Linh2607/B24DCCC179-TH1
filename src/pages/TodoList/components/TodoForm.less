@@ -1,0 +1,73 @@
+.formCard {
+	background: white;
+	border: 2px solid #d9d9d9;
+	border-radius: 8px;
+
+	:global(.ant-card-head) {
+		background: #f0f2f5;
+		border-bottom: 2px solid #d9d9d9;
+
+		:global(.ant-card-head-title) {
+			font-weight: bold;
+			color: #333;
+		}
+	}
+}
+
+.form {
+	:global(.ant-form-item) {
+		margin-bottom: 16px;
+
+		:global(.ant-form-item-label) {
+			label {
+				font-weight: 600;
+				color: #333;
+			}
+		}
+	}
+
+	:global(.ant-input),
+	:global(.ant-input-textarea textarea) {
+		border-radius: 6px;
+		font-size: 14px;
+
+		&:focus {
+			border-color: #667eea !important;
+			box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2) !important;
+		}
+	}
+}
+
+.actions {
+	display: flex;
+	gap: 12px;
+	margin-top: 24px;
+}
+
+.submitButton {
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	border: none;
+	font-weight: bold;
+	flex: 1;
+
+	&:hover {
+		opacity: 0.9;
+	}
+}
+
+@media (max-width: 768px) {
+	.form {
+		:global(.ant-form-item) {
+			margin-bottom: 12px;
+		}
+	}
+
+	.actions {
+		flex-direction: column;
+		gap: 8px;
+	}
+
+	.submitButton {
+		flex: 1;
+	}
+}
